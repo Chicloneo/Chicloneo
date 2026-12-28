@@ -29,6 +29,14 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
   </p>
 </div>
 
+## 🚀 Featured Projects
+
+[![GitHub](https://img.shields.io/badge/GitHub-MLOps-black?logo=github)](https://github.com/Chicloneo/icai-muiaap-operacion-de-modelos)
+  **[MLOps](https://github.com/Chicloneo/icai-muiaap-operacion-de-modelos)** — Machine Learning Operations repository including FastAPI, Pydantic, Docker, and more.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Migraine-black?logo=github)](https://github.com/Chicloneo/Proyecto-Ingenieria-Dato)
+  **[Data Engineering](https://github.com/Chicloneo/Proyecto-Ingenieria-Dato)** — An end-to-end (ETL) data engineering project on the medicines authorised in Spain for migraine.
+
 ## 💡 About Me
 
 - 🎓 **Education:** Pursuing my Master's Degree in Artificial Intelligence.
