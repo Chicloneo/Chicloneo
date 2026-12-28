@@ -9,10 +9,10 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
 <div align="center">
   <h3>💻 Core Skills</h3>
   <p>
-    <img height="32" src="https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-    <img height="32" src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" alt="Pandas">
-    <img height="32" src="https://img.shields.io/badge/Pydantic-E92063?logo=Pydantic&logoColor=white" alt="Pydantic">
-    <img height="32" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+    <img height="50" src="https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+    <img height="50" src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" alt="Pandas">
+    <img height="50" src="https://img.shields.io/badge/Pydantic-E92063?logo=Pydantic&logoColor=white" alt="Pydantic">
+    <img height="50" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
   </p>
 </div>
 
@@ -36,11 +36,11 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
 ## 📫 Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/santiago-lillo-mac%C3%ADas-00667b39a" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/santiago-lillo-mac%C3%ADas-00667b39a">
     <img src="imgs/LinkedIn.svg" alt="LinkedIn" height="40">
   </a>
   &nbsp;&nbsp;
-  <a href="https://mateeureka.wordpress.com/" target="_blank" rel="noopener noreferrer">
+  <a href="https://mateeureka.wordpress.com/"">
     <img src="imgs/Wordpress.svg" alt="WordPress" height="40">
   </a>
 </p>
