@@ -35,7 +35,13 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
   **[](https://github.com/Chicloneo/icai-muiaap-operacion-de-modelos)** — Machine Learning Operations repository including FastAPI, Pydantic, Docker, and more.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Migraine-black?logo=github)](https://github.com/Chicloneo/Proyecto-Ingenieria-Dato)
-  **[](https://github.com/Chicloneo/Proyecto-Ingenieria-Dato)** — An end-to-end (ETL) data engineering project on the medicines authorised in Spain for migraine.
+  **[](https://github.com/Chicloneo/Proyecto-Ingenieria-Dato)** — An end-to-end (ETL) Data Engineering project on the medicines authorised in Spain for migraine.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Machine_Learning-black?logo=github)](https://github.com/Chicloneo/Machine-Learning)
+  **[](https://github.com/Chicloneo/Machine-Learning)** — Machine Learning proofs and hands-on implementations.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mathematics_in_Lean-black?logo=github)](https://github.com/Chicloneo/Mathematics-in-Lean)
+  **[](https://github.com/Chicloneo/Mathematics-in-Lean)** — Mathematics results proven in Lean, from basics to more complex theories.
 
 ## 💡 About Me
 
