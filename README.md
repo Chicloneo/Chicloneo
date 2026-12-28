@@ -19,6 +19,7 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
 <div align="center">
   <h3>+ more 🔧</h3>
   <p>
+    <a href="#"><img src="https://img.shields.io/badge/L%E2%88%83%E2%88%80N-386EE0" alt="Lean"></a>
     <a href="#"><img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white" alt="Postman"></a>
     <a href="#"><img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
     <a href="#"><img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff" alt="MySQL"></a>
