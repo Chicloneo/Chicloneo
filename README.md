@@ -36,11 +36,11 @@ I am an **AI Master's Student** with background in **Mathematics** and **Compute
 ## 📫 Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/santiago-lillo-mac%C3%ADas-00667b39a">
+  <a href="https://www.linkedin.com/in/santiago-lillo-mac%C3%ADas-00667b39a" target="_blank" rel="noopener noreferrer">
     <img src="imgs/LinkedIn.svg" alt="LinkedIn" height="40">
   </a>
   &nbsp;&nbsp;
-  <a href="https://mateeureka.wordpress.com/">
+  <a href="https://mateeureka.wordpress.com/" target="_blank" rel="noopener noreferrer">
     <img src="imgs/Wordpress.svg" alt="WordPress" height="40">
   </a>
 </p>
